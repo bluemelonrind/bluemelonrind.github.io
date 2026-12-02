@@ -1,0 +1,9 @@
+# Local scratch / drafts
+a.html
+
+# Resume sources — never publish
+*.pdf
+*.tex
+
+# Workspace metadata
+.workbuddy/
